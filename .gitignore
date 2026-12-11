@@ -1,0 +1,20 @@
+# chave da API (nunca subir para o GitHub)
+.env
+.streamlit/secrets.toml
+
+# ambiente virtual
+venv/
+.venv/
+env/
+
+# banco vetorial gerado localmente
+chroma_db/
+chroma/
+
+# cache do Python
+__pycache__/
+*.pyc
+
+# sistema
+.DS_Store
+Thumbs.db
